@@ -8,6 +8,7 @@
         "ootruffle"
     ],
     "license": "MIT",
+    "icon": "assets/dynamicskies/icon.png",
     "environment": "client",
     "entrypoints": {
         "init": [

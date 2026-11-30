@@ -3,6 +3,7 @@
   "id": "dynamicskies",
   "version": "${version}",
   "name": "Dynamic Skies",
+  "icon": "assets/dynamicskies/icon.png",
   "environment": "client",
   "entrypoints": {
     "client": [

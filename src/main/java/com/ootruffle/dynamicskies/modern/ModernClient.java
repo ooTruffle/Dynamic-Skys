@@ -328,7 +328,7 @@ public final class ModernClient implements ClientModInitializer {
         }
 
         private Settings() {
-            super("dynamicskies-modern.json", "Dynamic Skies", Category.VISUALS);
+            super("dynamicskies-modern.json", "/assets/dynamicskies/oneconfig_icon.svg", "Dynamic Skies", Category.VISUALS);
 
             hideIf("cycleMinutes", () -> !cycleSkies);
             hideIf("overlayBlend", () -> skyMode == 0);

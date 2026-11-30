@@ -331,7 +331,7 @@ public class DynamicSkiesConfig extends Config {
     public static final DynamicSkiesConfig INSTANCE = new DynamicSkiesConfig();
 
     private DynamicSkiesConfig() {
-        super("dynamicskies.json", "Dynamic Skies", Category.VISUALS);
+        super("dynamicskies.json", "/assets/dynamicskies/oneconfig_icon.svg", "Dynamic Skies", Category.VISUALS);
 
         hideIf("cycleMinutes", () -> !cycleSkies);
         hideIf("overlayBlend", () -> skyMode == 0);
